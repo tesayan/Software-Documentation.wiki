@@ -1,7 +1,5 @@
 Table of content
 
-[introduction](https://github.com/tesayan/Software-Documentation/wiki/Software-Architecure-Documentation#introduction)
-
 
 # Title 
 
